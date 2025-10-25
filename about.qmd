@@ -1,9 +1,22 @@
 ---
-title: "About"
+title: "Leah Berti"
+image: Headshot.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+  links:
+    - text: E-mail
+      icon: envelope
+      href: mailto:berti2@uic.edu
+    - text: GitHub
+      icon: github
+      href: https://github.com/leab96
+    - text: resume
+      icon: file-text
+      href: Resume.pdf
 ---
-
-About this site
-
-```{r}
-1 + 1
-```
+I'm a second-year MSCA student in the College of Urban Planning and Public 
+Affairs at the University of Illinois at Chicago. Outside of school, I am a data
+and reporting analyst with Get Covered Illinois, the State of Illinois' state-
+based health insurance marketplace.

@@ -1,0 +1,8 @@
+---
+title: "Fall 2025"
+editor: visual
+editor_options: 
+  chunk_output_type: console
+---
+I'm currently enrolled in PA 504: Financial Management and Budgeting and PA 446:
+Coding for Civic Data Applications.

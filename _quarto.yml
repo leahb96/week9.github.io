@@ -1,13 +1,18 @@
 project:
   type: website
+  output-dir: docs
+  resources: Resume.pdf
 
 website:
-  title: "week9.github.io"
+  title: "PA 446 Week 9 Exercise"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about.qmd
+        text: About
+      - href: fall25.qmd
+        text: Coursework
 
 format:
   html:
@@ -16,6 +21,3 @@ format:
       - brand
     css: styles.css
     toc: true
-
-
-
